@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📱 Generador de Código QR - PWD 7° 2°</title>
+    <link href="style.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs/qrcode.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+   
+</head>
+<body>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+
+    <div class="container">
+        <div class="header">
+            <h1>✨ Generador de Código QR ✨</h1>
+            <div class="decorative-line"></div>
+            <p class="subtitle">
+                Creá códigos QR hermosos y personalizados para tus proyectos web. 
+                Perfectos para compartir en la Expo Técnica y presentaciones. 💫
+            </p>
+        </div>
+
+        <div id="alert" class="alert"></div>
+
+        <div class="form-section">
+            <!-- Panel Izquierdo: Formulario -->
+            <div class="left-panel">
+                <div class="form-group">
+                    <label for="link"> URL de tu Proyecto</label>
+                    <input 
+                        type="text" 
+                        id="link" 
+                        placeholder="https://github.com/tu-usuario/tu-proyecto"
+                        autocomplete="url"
+                    >
+                </div>
+
+                <div class="row">
+                    <div class="form-group">
+                        <label for="color"> Color Personalizado</label>
+                        <select id="color">
+                            <option value="#000000">⚫ Negro Clásico</option>
+                            <option value="#c2185b">💗 Rosa Intenso</option>
+                            <option value="#7b1fa2">💜 Violeta Elegante</option>
+                            <option value="#2e7d32">💚 Verde Natural</option>
+                            <option value="#1565c0">💙 Azul Profundo</option>
+                            <option value="#c62828">❤️ Rojo Pasión</option>
+                            <option value="#f57c00">🧡 Naranja Vibrante</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="size"> Tamaño</label>
+                        <select id="size">
+                            <option value="128">Pequeño (128px)</option>
+                            <option value="192">Mediano (192px)</option>
+                            <option value="256" selected>Grande (256px)</option>
+                            <option value="320">Extra Grande (320px)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button onclick="generateQR()">✨ Generar mi QR ✨</button>
+
+                
+            </div>
+
+            <!-- Panel Derecho: QR y Descarga -->
+            <div class="right-panel">
+                <div id="qrcode">
+                    <p class="empty-state">🌸 Ingresá una URL y creá tu código QR personalizado 🌸</p>
+                </div>
+
+                <button onclick="downloadQR()" class="download-btn" id="downloadBtn" disabled>
+                    💾 Descargar QR
+                </button>
+            </div>
+        </div>
+
+        <div class="footer">
+            <strong>EEST N.º 1 "Eduardo Ader"</strong>
+            Proyecto Web Dinámicos • 7° 2° B • 2025
+            <strong>Nahiara Sassone </strong>
+        </div>
+    </div>
+
+   
+     <script src="index.js"></script>
+</body>
+</html>
